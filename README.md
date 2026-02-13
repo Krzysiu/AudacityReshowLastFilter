@@ -1,7 +1,6 @@
 # AudacityReshowLastFilter v0.0.2 :headphones::sparkles:
 
 Welcome to the repo that finally gives Audacity users the superpower they've been dreaming of! :rocket:
-<img width="274" height="427" alt="Main menu of THE application" src="https://github.com/user-attachments/assets/e09dc06f-1f48-4ba5-abd9-d9dcff602144" />
 
 ## Why does this exist? :thinking:
 
@@ -13,6 +12,8 @@ Audacity is amazing, but it only gives you "Repeat". If you are testing a comple
 * **Repeat:** Applies the effect again. Boom. Done.
 * **Reshow (this script):** Opens the effect window again.
 * **Use Case:** You're tweaking a "Noise Gate". You apply it, listen... "Eh, too aggressive." Instead of diving into menus, you hit your hotkey, the window pops back up with your previous settings, you tweak one slider, and try again. Pure productivity! :coffee:
+
+* <img width="274" height="427" alt="Main menu of THE application" src="https://github.com/user-attachments/assets/e09dc06f-1f48-4ba5-abd9-d9dcff602144" />
 
 ## How to use this magic? :magic_wand:
 
